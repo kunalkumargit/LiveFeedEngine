@@ -8,6 +8,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "cd live-feed-app && npm run build",
     "deploy": "cd live-feed-app && npm run deploy"
   },
   "devDependencies": {
